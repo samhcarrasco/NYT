@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+pymupdf
+beautifulsoup4
+lxml
+sentence-transformers
+pyyaml
+httpx

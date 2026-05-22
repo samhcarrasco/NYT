@@ -1,0 +1,7 @@
+{
+  "source_id": "nyc_rent_guidelines_orders",
+  "title": "Apartment/Loft Orders & Explanatory Statements",
+  "word_count": 848,
+  "section_count": 2,
+  "parser_used": "beautifulsoup4/generic"
+}

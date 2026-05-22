@@ -1,0 +1,9 @@
+{
+  "source_id": "ny_ag_tenant_harassment",
+  "title": "Tenant",
+  "page_count": 12,
+  "word_count": 1510,
+  "section_count": 5,
+  "parser_used": "pdfplumber",
+  "source_type": "pdf"
+}

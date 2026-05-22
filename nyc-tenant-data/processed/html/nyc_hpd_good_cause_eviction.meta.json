@@ -1,0 +1,7 @@
+{
+  "source_id": "nyc_hpd_good_cause_eviction",
+  "title": "Good Cause Eviction",
+  "word_count": 1975,
+  "section_count": 3,
+  "parser_used": "beautifulsoup4/generic"
+}

@@ -1,0 +1,9 @@
+{
+  "source_id": "hcr_fact_sheet_18",
+  "title": "FACT SHEET # 18",
+  "page_count": 3,
+  "word_count": 1547,
+  "section_count": 4,
+  "parser_used": "pdfplumber",
+  "source_type": "pdf_from_html"
+}

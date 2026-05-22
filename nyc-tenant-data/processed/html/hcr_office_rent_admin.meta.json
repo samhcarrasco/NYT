@@ -1,0 +1,7 @@
+{
+  "source_id": "hcr_office_rent_admin",
+  "title": "Office of Rent Administration (ORA)",
+  "word_count": 1130,
+  "section_count": 10,
+  "parser_used": "beautifulsoup4/generic"
+}

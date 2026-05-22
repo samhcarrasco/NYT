@@ -1,0 +1,7 @@
+{
+  "source_id": "hcr_gce_main",
+  "title": "Good Cause Eviction",
+  "word_count": 123,
+  "section_count": 2,
+  "parser_used": "beautifulsoup4/generic"
+}

@@ -1,0 +1,628 @@
+sources:
+
+  # =============================================================================
+  # NY STATE STATUTES — nysenate.gov (primary law, authoritative)
+  # =============================================================================
+
+  # manual: true — nysenate.gov uses Cloudflare JS challenge; must download in browser
+  # Browser instructions: open URL → File > Save Page As > Webpage, HTML Only → place in raw/html/
+  - id: ny_rpl_article_7
+    type: html
+    jurisdiction: US-NY
+    topic: landlord_tenant_law
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/A7"
+    manual: true
+
+  - id: ny_rpl_226b
+    type: html
+    jurisdiction: US-NY
+    topic: subletting
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/226-B"
+    manual: true
+
+  - id: ny_rpl_227a
+    type: html
+    jurisdiction: US-NY
+    topic: lease_termination
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/227-A"
+    manual: true
+
+  - id: ny_rpl_227e
+    type: html
+    jurisdiction: US-NY
+    topic: duty_to_mitigate
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/227-E"
+    manual: true
+
+  - id: ny_rpl_235b
+    type: html
+    jurisdiction: US-NY
+    topic: warranty_of_habitability
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/235-B"
+    manual: true
+
+  - id: ny_rpl_235f
+    type: html
+    jurisdiction: US-NY
+    topic: roommates
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/235-F"
+    manual: true
+
+  - id: ny_rpapl_article_7
+    type: html
+    jurisdiction: US-NY
+    topic: eviction_proceedings
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPA/A7"
+    manual: true
+
+  - id: ny_rpapl_768
+    type: html
+    jurisdiction: US-NY
+    topic: illegal_lockout
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPA/768"
+    manual: true
+
+  - id: ny_gol_7_108
+    type: html
+    jurisdiction: US-NY
+    topic: security_deposits
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/GOB/7-108"
+    manual: true
+
+  - id: ny_multiple_dwelling_law
+    type: html
+    jurisdiction: US-NY
+    topic: multiple_dwelling_sro
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/MDW"
+    manual: true
+
+  - id: ny_exec_296
+    type: html
+    jurisdiction: US-NY
+    topic: housing_discrimination
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/EXC/296"
+    manual: true
+
+  # =============================================================================
+  # RENT STABILIZATION CODE — 9 NYCRR (binding regulation, authoritative)
+  # =============================================================================
+
+  # January 2025 amendments (IAI docs, service decrease, default rent formula) — newer than Oct 2023
+  - id: hcr_rent_stabilization_code
+    type: pdf
+    jurisdiction: US-NY
+    topic: rent_stabilization_regulations
+    authority_level: regulation
+    url: "https://hcr.ny.gov/system/files/documents/2023/10/rsc-rule-text-10.23.23.pdf"
+
+  - id: hcr_regulatory_information
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization_regulations
+    authority_level: regulation
+    url: "https://hcr.ny.gov/regulatory-information"
+
+  # =============================================================================
+  # NYC ADMINISTRATIVE CODE TITLE 26 — rent stabilization law text
+  # =============================================================================
+
+  - id: nyc_admin_code_t26
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: rent_stabilization_law
+    authority_level: primary_law
+    url: "https://nycadmincode.readthedocs.io/t26/index.html"
+
+  # =============================================================================
+  # HCR FACT SHEETS — DHCR official interpretation (agency_guidance)
+  # =============================================================================
+
+  # manual: true — index page returns 403; visit in browser to find additional fact sheets
+  - id: hcr_fact_sheets_index
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/rent-regulation-fact-sheets"
+    manual: true
+
+  - id: hcr_fact_sheet_1
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization_overview
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-1"
+
+  - id: hcr_fact_sheet_2
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization_rights
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-2"
+
+  - id: hcr_fact_sheet_3
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization_services
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-3"
+
+  - id: hcr_fact_sheet_4
+    type: html
+    jurisdiction: US-NY
+    topic: vacancy_deregulation
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-4"
+
+  - id: hcr_fact_sheet_5
+    type: pdf
+    jurisdiction: US-NY
+    topic: lease_renewal
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/system/files/documents/2024/11/fact-sheet-05-11-2024.pdf"
+
+  - id: hcr_fact_sheet_7
+    type: html
+    jurisdiction: US-NY
+    topic: roommates
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-7"
+
+  - id: hcr_fact_sheet_8
+    type: html
+    jurisdiction: US-NY
+    topic: subletting
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-8"
+
+  - id: hcr_fact_sheet_9
+    type: html
+    jurisdiction: US-NY
+    topic: security_deposits
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-9"
+
+  - id: hcr_fact_sheet_10
+    type: html
+    jurisdiction: US-NY
+    topic: services_repairs
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-10"
+
+  - id: hcr_fact_sheet_11
+    type: html
+    jurisdiction: US-NY
+    topic: heat_hot_water
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-11"
+
+  - id: hcr_fact_sheet_14
+    type: html
+    jurisdiction: US-NY
+    topic: rent_registration
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-14"
+
+  - id: hcr_fact_sheet_16
+    type: html
+    jurisdiction: US-NY
+    topic: succession_rights
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-16"
+
+  - id: hcr_fact_sheet_17
+    type: html
+    jurisdiction: US-NY
+    topic: eviction
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-17"
+
+  - id: hcr_fact_sheet_18
+    type: html
+    jurisdiction: US-NY
+    topic: owner_access
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-18"
+
+  - id: hcr_fact_sheet_19
+    type: html
+    jurisdiction: US-NY
+    topic: hotel_sro
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-19"
+
+  - id: hcr_fact_sheet_21
+    type: html
+    jurisdiction: US-NY
+    topic: rent_overcharge
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-21"
+
+  - id: hcr_fact_sheet_22
+    type: html
+    jurisdiction: US-NY
+    topic: owner_occupancy_eviction
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-22"
+
+  - id: hcr_fact_sheet_24
+    type: html
+    jurisdiction: US-NY
+    topic: major_capital_improvements
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-24"
+
+  - id: hcr_fact_sheet_26
+    type: pdf
+    jurisdiction: US-NY
+    topic: individual_apartment_improvements
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/system/files/documents/2025/07/fact-sheet-26-07-2025.pdf"
+
+  - id: hcr_fact_sheet_28
+    type: html
+    jurisdiction: US-NY
+    topic: decrease_in_services
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-28"
+
+  - id: hcr_fact_sheet_38
+    type: html
+    jurisdiction: US-NY
+    topic: substantial_rehabilitation
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/fact-sheet-38"
+
+  - id: hcr_fact_sheet_40
+    type: pdf
+    jurisdiction: US-NY
+    topic: preferential_rent
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/system/files/documents/2024/05/fact-sheet-40-05-2024_0.pdf"
+
+  # =============================================================================
+  # HCR OPERATIONAL BULLETINS & TENANT RESOURCES
+  # =============================================================================
+
+  - id: hcr_operational_bulletins
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization_policy
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/operational-bulletins"
+
+  - id: hcr_tenants_hub
+    type: html
+    jurisdiction: US-NY
+    topic: general_tenant_rights
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/tenants"
+
+  # =============================================================================
+  # NY ATTORNEY GENERAL — tenant guidance (explanatory)
+  # =============================================================================
+
+  # HTML publications page (the tenants_rights.pdf URL was returning wrong content)
+  - id: ny_ag_tenants_rights_guide
+    type: html
+    jurisdiction: US-NY
+    topic: general_tenant_rights
+    authority_level: explanatory
+    url: "https://ag.ny.gov/publications/residential-tenants-rights-guide"
+
+  - id: ny_ag_tenant_harassment
+    type: pdf
+    jurisdiction: US-NY
+    topic: tenant_harassment
+    authority_level: explanatory
+    url: "https://ag.ny.gov/sites/default/files/tenantharassment-nyc.pdf"
+
+  - id: ny_ag_good_cause_guide
+    type: html
+    jurisdiction: US-NY
+    topic: good_cause_eviction
+    authority_level: explanatory
+    url: "https://ag.ny.gov/publications/new-york-state-good-cause-eviction-law"
+
+  # =============================================================================
+  # NYC HPD — tenant guidance and topic pages
+  # =============================================================================
+
+  - id: nyc_hpd_good_cause_eviction
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: good_cause_eviction
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hpd/services-and-information/good-cause-eviction.page"
+
+  # manual: true — HTTP 403; save page in browser
+  - id: nyc_tenant_bill_of_rights
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: tenant_rights_summary
+    authority_level: explanatory
+    url: "https://www.nyc.gov/site/hpd/services-and-information/tenant-bill-of-rights.page"
+    manual: true
+
+  # manual: true — HTTP 403; download in browser
+  - id: nyc_hpd_abcs_housing_tenant
+    type: pdf
+    jurisdiction: US-NY-NYC
+    topic: general_tenant_rights
+    authority_level: explanatory
+    url: "https://www.nyc.gov/assets/hpd/downloads/pdfs/services/abcs-housing-tenant.pdf"
+    manual: true
+
+  # manual: true — HTTP 403; download in browser
+  - id: nyc_housing_maintenance_code
+    type: pdf
+    jurisdiction: US-NY-NYC
+    topic: repairs_habitability_code
+    authority_level: primary_law
+    url: "https://www.nyc.gov/assets/buildings/pdf/HousingMaintenanceCode.pdf"
+    manual: true
+
+  # manual: true — HTTP 403; save page in browser
+  - id: nyc_hpd_heat_hot_water
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: heat_hot_water
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hpd/services-and-information/heat-hot-water.page"
+    manual: true
+
+  # manual: true — HTTP 403; save page in browser
+  - id: nyc_hpd_mold
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: mold
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hpd/services-and-information/mold.page"
+    manual: true
+
+  # manual: true — HTTP 403; save page in browser
+  - id: nyc_hpd_lead_paint
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: lead_paint
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hpd/services-and-information/lead-based-paint.page"
+    manual: true
+
+  # manual: true — HTTP 403; save page in browser
+  - id: nyc_hpd_illegal_lockout_guide
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: illegal_lockout
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hpd/services-and-information/illegal-lockout.page"
+    manual: true
+
+  # =============================================================================
+  # NYC RENT GUIDELINES BOARD
+  # =============================================================================
+
+  - id: nyc_rent_guidelines_orders
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: rent_stabilized_rent_increases
+    authority_level: regulation
+    url: "https://rentguidelinesboard.cityofnewyork.us/rent-guidelines/apartment-loft-orders-explanatory-statements/"
+
+  # =============================================================================
+  # HCR RENT LAW OVERVIEW PAGES
+  # =============================================================================
+
+  - id: hcr_rent_law_updates
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/rent-laws-updates"
+
+  - id: hcr_office_rent_admin
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization_documents
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/office-rent-administration-ora"
+
+  - id: hcr_tenant_protection_unit
+    type: html
+    jurisdiction: US-NY
+    topic: tenant_protection
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/tenant-protection-unit"
+
+  - id: hcr_common_rent_issues
+    type: html
+    jurisdiction: US-NY
+    topic: rent_stabilization
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/most-common-rent-regulation-issues-tenants"
+
+  # =============================================================================
+  # NYC HOUSING COURT — guides and procedures
+  # =============================================================================
+
+  # manual: true — all nycourts.gov URLs return 403 to bots; save pages in browser
+  - id: nycourts_hp_action
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: housing_court_repairs
+    authority_level: explanatory
+    url: "https://www.nycourts.gov/courthelp/Homes/NYCHPActions.shtml"
+    manual: true
+
+  - id: nycourts_illegal_lockout_guide
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: illegal_lockout
+    authority_level: explanatory
+    url: "https://www.nycourts.gov/courthelp/Homes/NYCIllegal_lockouts.shtml"
+    manual: true
+
+  - id: nycourts_fee_waiver
+    type: html
+    jurisdiction: US-NY
+    topic: housing_court_forms
+    authority_level: explanatory
+    url: "https://www.nycourts.gov/courthelp/GoingToCourt/feeWaiver.shtml"
+    manual: true
+
+  - id: nycourts_nonpayment_answer
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: eviction_defense
+    authority_level: explanatory
+    url: "https://www.nycourts.gov/new-york-city-housing-court/answering-case-nyc-housing-court"
+    manual: true
+
+  # manual: true — 403 on both www and ww2; save page in browser
+  - id: nycourts_landlord_tenant_forms
+    type: html
+    jurisdiction: US-NY
+    topic: housing_court_forms
+    authority_level: explanatory
+    url: "https://ww2.nycourts.gov/forms/landlordtenant/index.shtml"
+    manual: true
+
+  # =============================================================================
+  # FAIR HOUSING / DISCRIMINATION
+  # =============================================================================
+
+  # manual: true — HTTP 403; save page in browser
+  - id: nyc_cchr_source_of_income
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: housing_discrimination
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/cchr/media/source-of-income.page"
+    manual: true
+
+  # manual: true — likely 403; try browser
+  - id: nyc_cchr_housing_discrimination
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: housing_discrimination
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/cchr/issues/housing.page"
+    manual: true
+
+  # =============================================================================
+  # NYC OPEN DATA — building-level datasets (CSV)
+  # =============================================================================
+
+  - id: hpd_housing_violations
+    type: csv
+    jurisdiction: US-NY-NYC
+    topic: building_violations
+    authority_level: dataset
+    url: "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv?$limit=50000"
+
+  - id: hpd_multiple_dwelling_registrations
+    type: csv
+    jurisdiction: US-NY-NYC
+    topic: building_registration
+    authority_level: dataset
+    url: "https://data.cityofnewyork.us/resource/tesw-yqqr.csv?$limit=50000"
+
+  - id: hpd_complaints_problems
+    type: csv
+    jurisdiction: US-NY-NYC
+    topic: housing_complaints
+    authority_level: dataset
+    url: "https://data.cityofnewyork.us/resource/ygpa-z7cr.csv?$limit=50000"
+
+  # manual: true — broken URL (returns image not PDF); try browser at publications page
+  - id: ny_ag_tenants_rights
+    type: pdf
+    jurisdiction: US-NY
+    topic: general_tenant_rights
+    authority_level: explanatory
+    url: "https://ag.ny.gov/sites/default/files/tenants_rights.pdf"
+    manual: true
+
+  # =============================================================================
+  # 2025-2026 UPDATES — new laws, new guidance, updated CPI notices
+  # =============================================================================
+
+  # GCE CPI notice Feb 2025: sets 8.79% local rent standard (CPI 3.79% + 5%)
+  - id: hcr_gce_main
+    type: html
+    jurisdiction: US-NY
+    topic: good_cause_eviction
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/good-cause-eviction"
+
+  - id: hcr_gce_notice_feb_2025
+    type: html
+    jurisdiction: US-NY
+    topic: good_cause_eviction
+    authority_level: agency_guidance
+    url: "https://hcr.ny.gov/good-cause-eviction-law-notice-february-2025"
+
+  # RGB Order 57 (June 30, 2025): 3% one-year / 4.5% two-year, effective Oct 1 2025
+  - id: rgb_order_57
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: rent_stabilized_rent_increases
+    authority_level: regulation
+    url: "https://rentguidelinesboard.cityofnewyork.us/2025-26-apartment-loft-order-57/"
+
+  # NYC Local Law 86 of 2025 — Rent Transparency Act, effective Jan 26 2026
+  # Requires rent-stabilized building owners to post notices identifying stabilized units
+  - id: nyc_local_law_86_rent_transparency
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: rent_stabilization
+    authority_level: primary_law
+    url: "https://www.nyc.gov/site/hpd/news/001-26/new-local-law-requires-rent-transparency-notices-tenants-rent-stabilized-housing"
+
+  # Cool Homes for All (2025) — AC requirement for landlords, tenant protections
+  # Compliance begins 2028-2030; tenants can request AC starting March 1 2028
+  # manual: true — no official agency page exists yet; enforcement deferred until 2028
+  - id: nyc_cool_homes_ac_law
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: habitability_cooling
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hpd/services-and-information/cool-homes.page"
+    manual: true
+
+  # NYC Right to Counsel — free lawyer for tenants facing eviction, income ≤200% FPL
+  - id: nyc_right_to_counsel
+    type: html
+    jurisdiction: US-NY-NYC
+    topic: eviction_defense
+    authority_level: agency_guidance
+    url: "https://www.nyc.gov/site/hra/help/legal-services-for-tenants.page"
+
+  # Retaliatory eviction protection — not previously in corpus
+  - id: ny_rpl_223b
+    type: html
+    jurisdiction: US-NY
+    topic: retaliation
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/223-B"
+    manual: true
+
+  # Domestic violence lease termination — RPL 227-c
+  - id: ny_rpl_227c
+    type: html
+    jurisdiction: US-NY
+    topic: domestic_violence_protections
+    authority_level: primary_law
+    url: "https://www.nysenate.gov/legislation/laws/RPP/227-C"
+    manual: true

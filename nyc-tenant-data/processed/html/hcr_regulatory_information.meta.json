@@ -1,0 +1,7 @@
+{
+  "source_id": "hcr_regulatory_information",
+  "title": "HCR Regulatory Information",
+  "word_count": 2657,
+  "section_count": 4,
+  "parser_used": "beautifulsoup4/generic"
+}

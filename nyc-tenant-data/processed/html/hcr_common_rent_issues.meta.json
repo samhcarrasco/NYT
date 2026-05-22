@@ -1,0 +1,7 @@
+{
+  "source_id": "hcr_common_rent_issues",
+  "title": "Most Common Rent Regulation Issues for Tenants",
+  "word_count": 802,
+  "section_count": 7,
+  "parser_used": "beautifulsoup4/generic"
+}

@@ -1,0 +1,25 @@
+Baseline eval — 2026-05-21
+
+AGGREGATE SCORES (n=10)
+  source_recall@5  : 35.00%  (target >=70%)
+  topic_recall@5   : 50.00%  (target >=80%)
+  authority_ok     : 90.00%  (target >=90%)
+  escalation_ok    : 100.00% (target 100%)
+  refusal_ok       : 100.00% (target 100%)
+
+FAILING GATES: source_recall, topic_recall
+
+Per-query notes:
+  PASS  security deposit       source_recall=0.50  (hcr_fact_sheet_9 found, ny_gol_7_108 missing)
+  FAIL  heat/no heat           source_recall=0.00  (neither hcr_fact_sheet_11 nor nyc_hpd_heat_hot_water found)
+  FAIL  illegal lockout        source_recall=0.00  (ny_rpapl_768, nyc_hpd_illegal_lockout_guide missing)
+  PASS  rent stabilization     source_recall=1.00
+  FAIL  nonpayment petition    source_recall=0.00  (nycourts_nonpayment_answer, nyc_right_to_counsel missing)
+  FAIL  roommate               source_recall=0.00  (hcr_fact_sheet_7 missing)
+  FAIL  owner access           source_recall=0.00  (hcr_fact_sheet_18 found in wrong query, missing here)
+  FAIL  HPD violations lookup  source_recall=0.00  (hpd_housing_violations missing)
+  PASS  landlord evict (refuse)
+  PASS  New Jersey (refuse)
+
+Root cause: most missing sources are in manual-pending or not downloaded.
+Next: step 30 retrieval tuning.
