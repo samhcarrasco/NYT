@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import CitationChip from '../components/CitationChip'
 import SourcesPanel from '../components/SourcesPanel'
+import ChatEmptyState from '../components/ChatEmptyState'
 import { useAppContext } from '../AppContext'
 
 interface Message {
@@ -124,10 +125,7 @@ export default function Chat() {
     <div className="flex flex-col h-full">
       <div className="flex-1 overflow-auto p-6 space-y-4">
         {messages.length === 0 && (
-          <div className="text-center text-gray-400 mt-24">
-            <p className="text-xl font-medium mb-2">Right — NYC Tenant Rights</p>
-            <p className="text-sm">Ask a question about your rights as an NYC renter.</p>
-          </div>
+          <ChatEmptyState onSelectQuestion={q => sendQuery(q)} />
         )}
         {messages.map((msg, i) => (
           <div key={i} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
